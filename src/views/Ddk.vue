@@ -1,7 +1,7 @@
 <template>
     <div class="page-content">
     
-        <div id="google-landing" class="project-landing">
+        <div id="ddk-landing" class="project-landing">
             <div class="row">
                 <h1>Workday<span> DevCon DDK</span></h1>
             </div>
@@ -26,6 +26,12 @@
                     <br>
 
                     In my role, I oversaw all creative and tech, creative direction, concepting, UX/UI, experience architecture, dev, and on-site execution. 
+
+                    <br>
+                    <br>
+                    <strong>Featured on: </strong>
+                    <a class="awards" href="https://www.awwwards.com/sites/the-harmonic-state"
+                    target="_blank">Bizbash </a> <h6>BEST USE OF EVENT TECHNOLOGY</h6>
 
                     </h4>
                 </div>
@@ -198,7 +204,7 @@ onUnmounted(() => {
 Google Page
 
 ===================================*/
-#google-landing {
+#ddk-landing {
     position: relative;
     background: url('../img/projects/ddk/backgrounds/ddk.png') right center no-repeat;
     min-height: 600px;
@@ -206,7 +212,7 @@ Google Page
     background-color: #262626;
 }
 
-#google-landing:before {
+#ddk-landing:before {
     position: absolute;
     width: 100%;
     height: 100%;
@@ -216,7 +222,13 @@ Google Page
     z-index: 1;
 }
 
+.awards {
+    color: #61e3d3;
+}
 
+h6 {
+    line-height: 20px;
+}
 
 
 
