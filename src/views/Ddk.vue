@@ -30,7 +30,7 @@
                     <br>
                     <br>
                     <strong>Featured on: </strong>
-                    <a class="awards" href="https://www.awwwards.com/sites/the-harmonic-state"
+                    <a class="awards" href="https://www.bizbash.com/event-production-planning/winners-of-bizbash-s-14th-annual-event-experience-awards"
                     target="_blank">Bizbash </a> <h6>BEST USE OF EVENT TECHNOLOGY</h6>
 
                     </h4>
