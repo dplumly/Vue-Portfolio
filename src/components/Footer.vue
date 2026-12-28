@@ -85,14 +85,20 @@
 				</a>
 			</li>
 		</ul>
-		<div id="footer-info" class="column eight centered">
+		<!-- <div id="footer-info" class="column eight centered">
 			<p>COPYRIGHT 2026 | DONNIE PLUMLY</p>
 			<p>Think, Make, Repeat.</p>
-		</div>
+		</div> -->
+
+        <div id="footer-info" class="column eight centered">
+            <p>COPYRIGHT {{ currentYear }} | DONNIE PLUMLY</p>
+            <p>Think, Make, Repeat.</p>
+        </div>
 	</footer>
 </template>
 
 <script setup>
+const currentYear = new Date().getFullYear()
 </script>
 
 
